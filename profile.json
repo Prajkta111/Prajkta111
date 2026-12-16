@@ -1,0 +1,38 @@
+{
+  "username": "Prajkta111",
+  "name": "Prajkta Lohar",
+  "accent": "#d7ff3c",
+  "roles": ["Full-Stack Developer", "QA & Automation Tester", "ML Enthusiast"],
+  "chips": ["@Prajkta111", "building & testing"],
+  "headlines": [
+    "Building web apps with Next.js, TypeScript & JavaScript.",
+    "Writing end-to-end UI automation with Playwright & POM.",
+    "Integrating ML models with ONNX Runtime & Python."
+  ],
+  "about": "Developer and automation tester building full-stack TypeScript/Next.js web apps, Playwright E2E test suites, and machine learning projects.",
+  "now": "building web apps, automation test suites, and ML integrations.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/prajkta-lohar-875180229", "url": "https://www.linkedin.com/in/prajkta-lohar-875180229/"},
+    {"kind": "github", "label": "GitHub", "handle": "@Prajkta111", "url": "https://github.com/Prajkta111"},
+    {"kind": "email", "label": "Email", "handle": "prajktalohar11@gmail.com", "url": "mailto:prajktalohar11@gmail.com"}
+  ],
+  "work_subtitle": "featured repositories",
+  "projects": [
+    {"repo": "Health-Predictor", "description": "Next.js ML health predictor using ONNX Runtime with a Python fallback.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "Automation_Testing_Internship_Log", "description": "End-to-end web UI automation testing projects built with Playwright and POM.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Seasonal-Agriculture-Performance-Analysis", "description": "VOIS internship project analyzing seasonal agriculture performance data.", "language": "Jupyter Notebook", "language_color": "#DA5B0B"},
+    {"repo": "Campus-Management-System-", "description": "Student, admin, and company portal connecting students with TPO.", "language": "CSS", "language_color": "#563d7c"},
+    {"repo": "evara-ecommerce-main", "description": "Responsive e-commerce web application built with HTML, CSS, and JavaScript.", "language": "HTML", "language_color": "#e34c26"},
+    {"repo": "RoomBridge", "description": "Smart room rental and roommate matching web application.", "language": "TypeScript", "language_color": "#3178c6"}
+  ],
+  "tools": ["ts", "js", "nextjs", "react", "py", "html", "css", "php", "git", "github", "vscode", "postman"],
+  "tech_3d": {
+    "columns": [
+      {"title": "FRONTEND", "items": ["Next.js & React", "TypeScript & JS", "HTML5 & CSS3", "Responsive UI", "Portfolio Web Apps"]},
+      {"title": "QA & TESTING", "items": ["Playwright E2E", "Page Object Model", "Web UI Automation", "Test Architecture", "Postman API Testing"]},
+      {"title": "ML & DATA", "items": ["Python & Notebooks", "ONNX Runtime", "Health Prediction", "Disease Modeling", "Data Analysis"]},
+      {"title": "BACKEND & TOOLS", "items": ["PHP & Web Portals", "Git & GitHub", "VS Code", "Campus Systems", "Full-Stack Delivery"]}
+    ],
+    "footer": "Full-Stack Web Apps · Playwright Automation Testing · Machine Learning Integrations"
+  }
+}
